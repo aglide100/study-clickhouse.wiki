@@ -4,7 +4,7 @@ docs: https://clickhouse.com/docs/en/intro
 
 ## ClickHouse란
 ***
-간단하게 설명하자면  컬럼지향형 DBMS로 설계되어 OnLine Analytical Processing(OLAP)에 적합하다는 특성을 가지고 있다.
+간단하게 설명하자면 yandex에서 컬럼지향형 DBMS로 설계하였고 OnLine Analytical Processing(OLAP)에 적합하다는 특성을 가지고 있다.
 
 
 ## OLAP란
@@ -29,34 +29,15 @@ ref :
 
 3. 오픈소스이다. 다른 DW용 DBMS로는 [SAP IQ(Sybase IQ)](https://help.sap.com/docs/SAP_IQ), [MariaDB ColumnStore](https://mariadb.com/kb/en/mariadb-columnstore/+questions/), [Teradata](https://www.teradata.com/), [Apache Kylin](https://kylin.apache.org/)등이 있지만 오픈소스는 그렇게 많지는 않다.
 
+## database-engines
 
-<br/>
-// en
+여러 DBMS의 intergration을 지원하기에 [데이터 베이스 엔진](https://clickhouse.com/docs/en/engines/database-engines)을 지원한다.
 
-## What is ClickHouse
-***
-Simply put, ClickHouse is designed as a column-oriented DBMS, which makes it suitable for Online Analytical Processing (OLAP).
+다만 [TableEngine](https://clickhouse.com/docs/en/engines/table-engines)항목이 있었고 좀더 자세히 보니 [Distributed Table Engine](https://clickhouse.com/docs/en/engines/table-engines/special/distributed)이 있다.
 
-## OLAP
-***
-As the name suggests, OLAP is a technology for analyzing large amounts of data through queries, commonly used in data warehouses and data lakes.
 
-Reference:
-- [Wikipedia - Online Analytical Processing](https://en.wikipedia.org/wiki/Online_analytical_processing)
-- [IBM - OLAP](https://www.ibm.com/topics/olap)
-- [AWS - What is OLAP?](https://aws.amazon.com/what-is/olap)
-
-## Why Use ClickHouse?
-***
-After reviewing the documentation and landing page, several reasons come to mind:
-
-1. Thanks to the features of column-oriented DBMS and ClickHouse, it boasts fast data retrieval.
-   - [Performance When Inserting Data](https://clickhouse.com/docs/en/concepts/why-clickhouse-is-so-fast#performance-when-inserting-data)
-
-2. It supports integration with various data sources
-   - [Integrations](https://clickhouse.com/docs/en/integrations)
-
-3. ClickHouse is written by open-source. While there are other DBMS for OLAP like [SAP IQ(Sybase IQ)](https://help.sap.com/docs/SAP_IQ), [MariaDB ColumnStore](https://mariadb.com/kb/en/mariadb-columnstore/+questions/), [Teradata](https://www.teradata.com/), [Apache Kylin](https://kylin.apache.org/), pretty hard to find project written by open-source.
+## ClickHouse Cluster
+ref: https://clickhouse.com/docs/en/architecture/cluster-deployment
 
 
 
