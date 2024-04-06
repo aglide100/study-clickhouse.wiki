@@ -19,7 +19,7 @@ ref :
 
 ## 왜 사용하는가?
 ***
-우선 문서와 랜딩페이지를 보았을때 몇가지 이유를 생각해보았는데
+우선 문서와 랜딩페이지를 보면서 몇가지 이유를 생각해보았는데
 
 1. 컬럼지향 DBMS와 ClickHouse의 특징으로 인해 데이터조회가 빠르다는 특징을 가진다.
 > [why-clickhouse-is-so-fast](https://clickhouse.com/docs/en/concepts/why-clickhouse-is-so-fast#performance-when-inserting-data)
