@@ -29,14 +29,17 @@ ref :
 
 3. 오픈소스이다. 다른 DW용 DBMS로는 [SAP IQ(Sybase IQ)](https://help.sap.com/docs/SAP_IQ), [MariaDB ColumnStore](https://mariadb.com/kb/en/mariadb-columnstore/+questions/), [Teradata](https://www.teradata.com/), [Apache Kylin](https://kylin.apache.org/)등이 있지만 오픈소스는 그렇게 많지는 않다.
 
-## database-engines
+## Database engines
 
-여러 DBMS의 intergration을 지원하기에 [데이터 베이스 엔진](https://clickhouse.com/docs/en/engines/database-engines)을 지원한다.
+여러 DBMS의 intergration을 지원하기에? [데이터 베이스 엔진](https://clickhouse.com/docs/en/engines/database-engines)을 지원한다.
 
 다만 [TableEngine](https://clickhouse.com/docs/en/engines/table-engines)항목이 있었고 좀더 자세히 보니 [Distributed Table Engine](https://clickhouse.com/docs/en/engines/table-engines/special/distributed)이 있다.
 
 
 ## ClickHouse Cluster
+
+Distributed Table Engine에서 알 수 있듯이 클러스터 서버에 ClickHouse를 배포할 수 있는 듯 하다.
+
 ref: https://clickhouse.com/docs/en/architecture/cluster-deployment
 
 
