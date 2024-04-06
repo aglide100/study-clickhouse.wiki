@@ -22,10 +22,10 @@ ref :
 우선 문서와 랜딩페이지를 보았을때 몇가지 이유를 생각해보았는데
 
 1. 컬럼지향 DBMS와 ClickHouse의 특징으로 인해 데이터조회가 빠르다는 특징을 가진다.
-> [Performance When Inserting Data](https://clickhouse.com/docs/en/concepts/why-clickhouse-is-so-fast#performance-when-inserting-data)
+> [why-clickhouse-is-so-fast](https://clickhouse.com/docs/en/concepts/why-clickhouse-is-so-fast#performance-when-inserting-data)
 
 2. 여러 데이터 소스를 intergration이 가능한데 지원폭이 생각보다 많다.
-> [Integrations](https://clickhouse.com/docs/en/integrations)
+> [integrations](https://clickhouse.com/docs/en/integrations)
 
 3. 오픈소스이다. 다른 DW용 DBMS로는 [SAP IQ(Sybase IQ)](https://help.sap.com/docs/SAP_IQ), [MariaDB ColumnStore](https://mariadb.com/kb/en/mariadb-columnstore/+questions/), [Teradata](https://www.teradata.com/), [Apache Kylin](https://kylin.apache.org/)등이 있지만 오픈소스는 그렇게 많지는 않다.
 
